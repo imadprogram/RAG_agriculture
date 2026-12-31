@@ -3,6 +3,7 @@ name = "agriculture-rag"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "chromadb>=1.5.9",
     "pymupdf>=2.3",
     "sentence-transformers>=6.3.0",
 ]
